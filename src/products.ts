@@ -1,6 +1,200 @@
 import { type Product } from "./cartStorage";
 
 export const products: Product[] = [
+  // ===== Новый Год =====
+  {
+    id: "olivier-salad",
+    title: {
+      ru: "Оливье «Классический»",
+      en: "Classic Olivier salad",
+    },
+    category: ["new_year", "salads"],
+    description: {
+      ru: "Тот самый любимый новогодний салат с нежной заправкой и классическим домашним вкусом.",
+      en: "The beloved New Year's salad with a creamy dressing and a classic homemade taste.",
+    },
+    prices: [
+      { label: { ru: "кг", en: "kg" }, price: 300 }
+    ],
+    image: "/products/olivier-salad.jpg",
+  },
+  {
+    id: "mimosa-salmon-salad",
+    title: {
+      ru: "Мимоза с лососем",
+      en: "Mimosa salad with salmon",
+    },
+    category: "new_year",
+    description: {
+      ru: "Нежный слоёный салат с лососем, яйцом, овощами и воздушной сливочной заправкой.",
+      en: "A delicate layered salad with salmon, egg, vegetables and a light creamy dressing.",
+    },
+    prices: [
+      { label: { ru: "кг", en: "kg" }, price: 270 }
+    ],
+    image: "/products/mimosa-salmon-salad.jpg",
+  },
+  {
+    id: "herring-under-fur-coat",
+    title: {
+      ru: "Сельдь под шубой",
+      en: "Herring under a fur coat",
+    },
+    category: "new_year",
+    description: {
+      ru: "Новогодняя классика с сельдью, свёклой, картофелем и морковью под нежной заправкой.",
+      en: "A New Year's classic with herring, beetroot, potato and carrot under a creamy dressing.",
+    },
+    prices: [
+      { label: { ru: "кг", en: "kg" }, price: 300 }
+    ],
+    image: "/products/herring-under-fur-coat.jpg",
+  },
+  {
+    id: "crab-salad",
+    title: {
+      ru: "Крабовый салат",
+      en: "Crab stick salad",
+    },
+    category: ["new_year", "salads"],
+    description: {
+      ru: "Лёгкий домашний салат с крабовыми палочками, яйцом и нежной заправкой.",
+      en: "A light homemade salad with crab sticks, egg and a creamy dressing.",
+    },
+    prices: [
+      { label: { ru: "кг", en: "kg" }, price: 190 }
+    ],
+    image: "/products/crab-salad.jpg",
+  },
+  {
+    id: "beetroot-prune-walnut-salad",
+    title: {
+      ru: "Салат с запечённой свёклой, черносливом и грецкими орехами",
+      en: "Roasted beetroot salad with prunes and walnuts",
+    },
+    category: "new_year",
+    description: {
+      ru: "Запечённая свёкла, сладкий чернослив и грецкие орехи в гармоничном праздничном сочетании.",
+      en: "Roasted beetroot, sweet prunes and walnuts in a harmonious festive combination.",
+    },
+    prices: [
+      { label: { ru: "кг", en: "kg" }, price: 220 }
+    ],
+    image: "/products/beetroot-prune-walnut-salad.jpg",
+  },
+  {
+    id: "chicken-pineapple-salad",
+    title: {
+      ru: "Салат с нежной курочкой и ананасом",
+      en: "Tender chicken and pineapple salad",
+    },
+    category: "new_year",
+    description: {
+      ru: "Нежная курочка, сочный ананас и сыр в сливочной заправке с лёгкой пикантной ноткой.",
+      en: "Tender chicken, juicy pineapple and cheese in a creamy dressing with a light piquant note.",
+    },
+    prices: [
+      { label: { ru: "кг", en: "kg" }, price: 290 }
+    ],
+    image: "/products/chicken-pineapple-salad.jpg",
+  },
+  {
+    id: "baked-chicken-roll-herbs",
+    title: {
+      ru: "Запечённый куриный рулет с травами",
+      en: "Baked chicken roll with herbs",
+    },
+    category: "new_year",
+    description: {
+      ru: "Сочный домашний рулет из курицы с ароматными травами, запечённый до золотистой корочки.",
+      en: "A juicy homemade chicken roll with fragrant herbs, baked to a golden crust.",
+    },
+    prices: [
+      { label: { ru: "кг", en: "kg" }, price: 390 }
+    ],
+    image: "/products/baked-chicken-roll-herbs.jpg",
+  },
+  {
+    id: "mini-tartlets-mushroom",
+    title: {
+      ru: "Мини-тарталетки с грибной начинкой",
+      en: "Mini tartlets with mushroom filling",
+    },
+    category: "new_year",
+    description: {
+      ru: "Хрустящие мини-тарталетки с нежной сливочной начинкой из шампиньонов.",
+      en: "Crispy mini tartlets with a delicate creamy champignon filling.",
+    },
+    prices: [
+      { label: { ru: "10 шт", en: "10 pcs" }, price: 180 }
+    ],
+    image: "/products/mini-tartlets-mushroom.jpg",
+  },
+  {
+    id: "mini-frittatas-spinach-mushroom",
+    title: {
+      ru: "Мини-фриттаты со шпинатом и грибами",
+      en: "Mini frittatas with spinach and mushrooms",
+    },
+    category: "new_year",
+    description: {
+      ru: "Нежные запечённые мини-фриттаты с шампиньонами и шпинатом. Отличная закуска для праздничного стола.",
+      en: "Tender baked mini frittatas with champignons and spinach. A perfect appetizer for the festive table.",
+    },
+    prices: [
+      { label: { ru: "10 шт", en: "10 pcs" }, price: 190 }
+    ],
+    image: "/products/mini-frittatas-spinach-mushroom.jpg",
+  },
+  {
+    id: "festive-appetizer-set",
+    title: {
+      ru: "Праздничный сет закусок",
+      en: "Festive appetizer set",
+    },
+    category: "new_year",
+    description: {
+      ru: "10 мини-тарталеток с грибной начинкой и 10 мини-фриттат со шпинатом и грибами.",
+      en: "10 mini tartlets with mushroom filling and 10 mini frittatas with spinach and mushrooms.",
+    },
+    prices: [
+      { label: { ru: "20 шт", en: "20 pcs" }, price: 350 }
+    ],
+    image: "/products/festive-appetizer-set.jpg",
+  },
+  {
+    id: "family-new-year-table-4",
+    title: {
+      ru: "Семейный новогодний стол на 4 человека",
+      en: "Family New Year table for 4",
+    },
+    category: "new_year",
+    description: {
+      ru: "Готовый праздничный набор: три салата, запечённый куриный рулет и 20 мини-закусок. Всё необходимое для уютного новогоднего стола на четверых.",
+      en: "A ready-made festive set: three salads, a baked chicken roll and 20 mini appetizers. Everything you need for a cozy New Year's table for four.",
+    },
+    prices: [
+      { label: { ru: "набор", en: "set" }, price: 950 }
+    ],
+    image: "/products/family-new-year-table-4.jpg",
+  },
+  {
+    id: "cake-carrot",
+    title: {
+      ru: "Домашний морковный торт",
+      en: "Homemade carrot cake",
+    },
+    category: ["new_year", "desserts"],
+    description: {
+      ru: "Наш фирменный сочный морковный торт с пряными коржами и нежным кремом. Целый торт рассчитан примерно на 20 кусочков.",
+      en: "Our signature moist carrot cake with spiced layers and a delicate cream. A whole cake serves about 20 slices.",
+    },
+    prices: [
+      { label: { ru: "целый торт", en: "whole cake" }, price: 500 }
+    ],
+    image: "/products/cake-carrot.jpg",
+  },
+  // ===== Остальное меню =====
   {
     id: "pumpkin-cream-soup",
     title: {
@@ -646,23 +840,6 @@ export const products: Product[] = [
     image: "/products/kish-losos.jpg",
   },
   {
-    id: "cake-carrot",
-    title: {
-      ru: "Морковный торт",
-      en: "Carrot cake",
-    },
-    category: "desserts",
-    description: {
-      ru: "Сочный пряный морковный бисквит с нежным сливочным кремом, тающий во рту с первого кусочка.",
-      en: "Moist spiced carrot sponge cake with delicate cream cheese frosting that melts in your mouth from the very first bite.",
-    },
-    prices: [
-      { label: { ru: "2.5кг", en: "2.5kg" }, price: 500 },
-      { label: { ru: "порция", en: "portion" }, price: 35 },
-    ],
-    image: "/products/cake-carrot.jpg",
-  },
-  {
     id: "sharlik",
     title: {
       ru: "Шоколадный шарлик",
@@ -694,37 +871,5 @@ export const products: Product[] = [
       { label: { ru: "кг", en: "kg" }, price: 160 }
     ],
     image: "/products/vinegret.jpg",
-  },
-  {
-    id: "olivier-salad",
-    title: {
-      ru: "Оливье",
-      en: "Olivier salad",
-    },
-    category: "salads",
-    description: {
-      ru: "Классический салат с нежной текстурой и знакомым вкусом, который любят все.",
-      en: "A classic salad with a creamy texture and a familiar flavor loved by everyone.",
-    },
-    prices: [
-      { label: { ru: "кг", en: "kg" }, price: 300 }
-    ],
-    image: "/products/olivier-salad.jpg",
-  },
-  {
-    id: "crab-salad",
-    title: {
-      ru: "Крабовый салат",
-      en: "Crab salad",
-    },
-    category: "salads",
-    description: {
-      ru: "Нежный и сочный салат — лёгкий, свежий и очень вкусный.",
-      en: "A tender and juicy salad — light, fresh, and very delicious.",
-    },
-    prices: [
-      { label: { ru: "кг", en: "kg" }, price: 160 }
-    ],
-    image: "/products/crab-salad.jpg",
   },
 ];

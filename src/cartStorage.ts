@@ -11,6 +11,7 @@ export type PriceOption = {
 };
 
 export type ProductCategory =
+  | "new_year"
   | "frozen"
   | "hot"
   | "soups"
@@ -22,7 +23,7 @@ export type ProductCategory =
 export type Product = {
   id: string;
   title: LocalizedText;
-  category: ProductCategory;
+  category: ProductCategory | ProductCategory[]; // массив — товар сразу в нескольких категориях
   description: LocalizedText;
   image: string;
   prices: PriceOption[];

@@ -24,6 +24,7 @@ export function CatalogPage({
 
   const categories = [
     { key: "all", label: t(lang, "all") },
+    { key: "new_year", label: t(lang, "new_year") },
     { key: "frozen", label: t(lang, "frozen") },
     { key: "hot", label: t(lang, "hot") },
     { key: "soups", label: t(lang, "soups") },
@@ -42,7 +43,11 @@ export function CatalogPage({
       p.title[lang].toLowerCase().includes(query.toLowerCase())
     )
     .filter((p) =>
-      category === "all" ? true : p.category === category
+      category === "all"
+        ? true
+        : Array.isArray(p.category)
+          ? p.category.includes(category)
+          : p.category === category
     );
 
   const totalCount = cart.reduce((sum, item) => sum + item.quantity, 0);

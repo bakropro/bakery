@@ -36,7 +36,8 @@ export const translations = {
     back: "Назад",
     add: "Добавить",
     soups: "Супы",
-    semifinished: "Полуфабрикаты"
+    semifinished: "Полуфабрикаты",
+    new_year: "Новый Год"
     
   },
 
@@ -75,7 +76,8 @@ export const translations = {
     back: "Back",
     add: "Add",
     soups: "Soups",
-    semifinished: "Semifinished"
+    semifinished: "Semifinished",
+    new_year: "New Year"
     
   },
 } as const;
