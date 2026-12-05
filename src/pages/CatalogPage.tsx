@@ -24,7 +24,7 @@ export function CatalogPage({
 
   const categories = [
     { key: "all", label: t(lang, "all") },
-    { key: "new_year", label: t(lang, "new_year") },
+    { key: "new_year", label: "❄ " + t(lang, "new_year") },
     { key: "frozen", label: t(lang, "frozen") },
     { key: "hot", label: t(lang, "hot") },
     { key: "soups", label: t(lang, "soups") },
@@ -98,7 +98,11 @@ export function CatalogPage({
           {categories.map((c) => (
             <button
               key={c.key}
-              className={"category-btn" + (category === c.key ? " active" : "")}
+              className={
+                "category-btn" +
+                (c.key === "new_year" ? " new-year" : "") +
+                (category === c.key ? " active" : "")
+              }
               onClick={() => setCategory(c.key)}
               type="button"
             >

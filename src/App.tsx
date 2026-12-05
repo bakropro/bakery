@@ -5,6 +5,7 @@ import { CartPage } from "./pages/CartPage";
 import { CheckoutPage } from "./pages/CheckoutPage";
 import { ProductPage } from "./pages/ProductPage";
 import { BottomTabs } from "./components/BottomTabs";
+import { Snowfall } from "./components/Snowfall";
 import {
   loadCart,
   saveCart,
@@ -86,6 +87,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <div className="app">
+        <Snowfall />
         <div className="page">
           <Routes>
             <Route

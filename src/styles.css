@@ -811,3 +811,43 @@ body,
   align-items: center;
   gap: 4px;
 }
+/* ===== Новый Год (можно удалить весь блок целиком) ===== */
+.snowfall {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.snowflake {
+  position: absolute;
+  top: -20px;
+  color: #a9c7e8;
+  line-height: 1;
+  animation-name: snowfall-drop;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowfall-drop {
+  to {
+    transform: translate(var(--drift, 0), 105vh) rotate(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall {
+    display: none;
+  }
+}
+
+.category-btn.new-year {
+  background: #fde8e8;
+  color: #b91c1c;
+}
+
+.category-btn.new-year.active {
+  background: #b91c1c;
+  color: #fff;
+}
